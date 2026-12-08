@@ -83,7 +83,7 @@
     {
       "id": "early-bird",
       "tier": 3,
-      "value": 42
+      "value": 45
     },
     {
       "id": "weekend-warrior",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-07",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-05",
         "cleared": 0,
@@ -466,5 +471,5 @@
       "mp"
     ]
   },
-  "syncedAt": "2026-12-06T23:16:25.375Z"
+  "syncedAt": "2026-12-08T05:38:49.026Z"
 }
