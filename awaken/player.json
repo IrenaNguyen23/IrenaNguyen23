@@ -1,8 +1,8 @@
 {
   "login": "IrenaNguyen23",
-  "level": 5,
+  "level": 4,
   "overall": "B",
-  "overallPercentile": 0.7659844320882897,
+  "overallPercentile": 0.7595912533524118,
   "layout": "default",
   "class": {
     "name": "Illusionist",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 3,
-      "rank": "D",
-      "percentile": 0.507696117492914
+      "value": 2,
+      "rank": "E",
+      "percentile": 0.35265963279786033
     },
     {
       "code": "LUK",
@@ -48,7 +48,15 @@
       "percentile": 0
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "stat",
+      "subject": "VIT",
+      "from": "D",
+      "to": "E",
+      "at": "2026-12-14T07:00:55.868Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-13",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-12",
         "cleared": 0,
@@ -472,11 +485,6 @@
         "date": "2026-10-10",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-09",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 0,
@@ -491,5 +499,5 @@
       "mp"
     ]
   },
-  "syncedAt": "2026-12-13T06:49:28.923Z"
+  "syncedAt": "2026-12-14T07:00:55.868Z"
 }
