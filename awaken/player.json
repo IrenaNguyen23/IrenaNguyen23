@@ -1,21 +1,21 @@
 {
   "login": "IrenaNguyen23",
-  "level": 4,
+  "level": 5,
   "overall": "B",
-  "overallPercentile": 0.7595912533524118,
+  "overallPercentile": 0.7663589467094818,
   "layout": "default",
   "class": {
     "name": "Illusionist",
     "element": "Wind",
     "from": "HTML"
   },
-  "title": "Early Bird",
+  "title": "Veteran",
   "stats": [
     {
       "code": "STR",
-      "value": 116,
+      "value": 118,
       "rank": "C",
-      "percentile": 0.7103914882537267
+      "percentile": 0.714102763709437
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 2,
-      "rank": "E",
-      "percentile": 0.35265963279786033
+      "value": 3,
+      "rank": "D",
+      "percentile": 0.507696117492914
     },
     {
       "code": "LUK",
@@ -48,7 +48,22 @@
       "percentile": 0
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "level",
+      "subject": "Level",
+      "from": "4",
+      "to": "5",
+      "at": "2026-12-29T01:00:22.160Z"
+    },
+    {
+      "kind": "stat",
+      "subject": "VIT",
+      "from": "E",
+      "to": "D",
+      "at": "2026-12-29T01:00:22.160Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -68,7 +83,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 116
+      "value": 118
     },
     {
       "id": "unbroken",
@@ -82,8 +97,8 @@
     },
     {
       "id": "early-bird",
-      "tier": 3,
-      "value": 45
+      "tier": 2,
+      "value": 38
     },
     {
       "id": "weekend-warrior",
@@ -143,7 +158,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 4
+      "value": 5
     },
     {
       "id": "daily-grinder",
@@ -178,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-28",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-26",
         "cleared": 0,
@@ -472,11 +492,6 @@
         "date": "2026-10-24",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-23",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 0,
@@ -491,5 +506,5 @@
       "mp"
     ]
   },
-  "syncedAt": "2026-12-27T21:24:08.164Z"
+  "syncedAt": "2026-12-29T01:00:22.160Z"
 }
