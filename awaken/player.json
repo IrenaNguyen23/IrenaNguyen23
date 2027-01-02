@@ -50,6 +50,13 @@
   ],
   "events": [
     {
+      "kind": "achievement",
+      "subject": "collector",
+      "from": "0",
+      "to": "1",
+      "at": "2027-01-02T21:33:58.465Z"
+    },
+    {
       "kind": "level",
       "subject": "Level",
       "from": "4",
@@ -173,7 +180,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 5
+      "value": 6
     },
     {
       "id": "boss-slayer",
@@ -187,12 +194,17 @@
     },
     {
       "id": "collector",
-      "tier": 0,
-      "value": 3
+      "tier": 1,
+      "value": 4
     }
   ],
   "quests": {
     "days": [
+      {
+        "date": "2027-01-01",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-31",
         "cleared": 0,
@@ -487,24 +499,20 @@
         "date": "2026-10-28",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-27",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 0,
     "run": 0,
     "bestRun": 0,
-    "questsDone": 5,
+    "questsDone": 6,
     "bosses": [],
     "escapes": 2,
     "kinds": [
       "contribute",
       "average",
-      "mp"
+      "mp",
+      "star"
     ]
   },
-  "syncedAt": "2027-01-01T22:40:20.599Z"
+  "syncedAt": "2027-01-02T21:33:58.465Z"
 }
